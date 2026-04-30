@@ -1,15 +1,14 @@
 # Email Bot
-
-Bot untuk kirim email otomatis via Gmail.
+Email-bot for automacily send email
 
 ## Setup
 
-1. Clone repo ini
-2. Copy `.env.example` → `.env` dan isi dengan kredensial kamu
-3. Download `credentials.json` dari Google Cloud Console
+1. Clone this repo
+2. Copy `.env.example` → `.env` and fill with your credential
+3. Download `credentials.json` from  Google Cloud Console
 4. Install dependencies: `pip install -r requirements.txt`
-5. Jalankan `authenticate.py` untuk generate `token.pickle`
-6. Siapkan `daftar.csv` dengan kolom: `name, email`
+5. Run `authenticate.py` for generate `token.pickle`
+6. Prepare `daftar.csv` coloumn: `name, email`
 
 ## Format CSV
 
